@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "remoteplayer:item/control_tablet_mk3"
+  }
+}

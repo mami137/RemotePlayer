@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SGS",
+    "GIG",
+    "SGS"
+  ],
+  "key": {
+    "G": { "item": "minecraft:glass_pane" },
+    "S": { "item": "minecraft:string" },
+    "I": { "item": "minecraft:iron_block" }
+  },
+  "result": {
+    "id": "remoteplayer:control_tablet_mk1",
+    "count": 1
+  }
+}

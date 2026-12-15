@@ -1,0 +1,43 @@
+{
+  "required": true,
+  "package": "com.remoteplayer.mixin",
+  "plugin": "com.remoteplayer.mixin.RemotePlayerMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "mixins": [
+    "AbstractContainerMenuMixin",
+    "ChunkMapAccessor",
+    "ChunkMapMixin",
+    "ItemStackMixin",
+    "MobMixin",
+    "PlayerChunkSenderMixin",
+    "PlayerListMixin",
+    "ServerEntityMixin",
+    "ServerExplosionMixin",
+    "ServerGamePacketListenerImplMixin",
+    "ServerPlayerMixin",
+    "TrackedEntityMixin"
+  ],
+  "client": [
+    "CameraMixin",
+    "ChatScreenMixin",
+    "ClientLevelMixin",
+    "ClientPacketListenerMixin",
+    "EntityClientMixin",
+    "GameRendererMixin",
+    "GuiMixin",
+    "InterpolationHandlerMixin",
+    "ItemInHandRendererMixin",
+    "KeyboardInputMixin",
+    "LevelRendererMixin",
+    "LivingEntityClientMixin",
+    "LocalPlayerMixin",
+    "MinecraftAccessor",
+    "MinecraftMixin",
+    "MouseHandlerMixin",
+    "RemotePlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

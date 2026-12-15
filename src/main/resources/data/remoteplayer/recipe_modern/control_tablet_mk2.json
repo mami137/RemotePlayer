@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "LBL",
+    "BAB",
+    "LBL"
+  ],
+  "key": {
+    "L": "minecraft:lapis_block",
+    "A": "minecraft:amethyst_shard",
+    "B": "minecraft:blue_stained_glass_pane"
+  },
+  "result": {
+    "id": "remoteplayer:control_tablet_mk2",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+versions/*/build/
+versions/*/.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local toolchains, backups & outputs
+.tools/
+backups/
+builds/
+*.zip
+
+# Loom / run directories
+run/
+runs/
+logs/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+out/
+
+# OS
+.DS_Store
+Thumbs.db

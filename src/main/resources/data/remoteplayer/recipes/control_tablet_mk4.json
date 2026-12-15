@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "REW",
+    "ENE",
+    "BEK"
+  ],
+  "key": {
+    "R": { "item": "minecraft:red_stained_glass_pane" },
+    "W": { "item": "minecraft:glass_pane" },
+    "B": { "item": "minecraft:blue_stained_glass_pane" },
+    "K": { "item": "minecraft:gray_stained_glass_pane" },
+    "E": { "item": "minecraft:echo_shard" },
+    "N": { "item": "minecraft:nether_star" }
+  },
+  "result": {
+    "item": "remoteplayer:control_tablet_mk4",
+    "count": 1
+  }
+}
