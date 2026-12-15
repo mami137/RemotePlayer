@@ -4,7 +4,9 @@ Take control of other players and mobs in real time using craftable **Control Ta
 
 Supports **Minecraft 1.20 – 26.3** on **Fabric**, **NeoForge** and **Forge** (Forge: 1.20 – 1.20.4), built from a single codebase with [Stonecutter](https://stonecutter.kikugie.dev/) and [Architectury Loom](https://github.com/architectury/architectury-loom).
 
-- Modrinth: https://modrinth.com/project/remoteplayer
+- **Modrinth:** https://modrinth.com/mod/remoteplayer
+- **CurseForge:** https://www.curseforge.com/minecraft/mc-mods/remoteplayer
+
 
 ## Features
 
